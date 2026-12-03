@@ -737,13 +737,6 @@ button.certificate-preview {
   border: 1px solid var(--rule);
 }
 
-.medal-preview {
-  background: var(--rose);
-  border: 0;
-}
-
-.medal-preview > img { aspect-ratio: 1.3; }
-
 .award-body { padding: 0.9rem 0 0.5rem; }
 
 .award-grade-current .award-body {
@@ -1043,7 +1036,6 @@ button.certificate-preview {
 @media (max-width: 530px) {
   .profile-line { font-size: 0.875rem; }
   .awards-grid, .award-grade-current .award-card { grid-template-columns: minmax(0, 1fr); }
-  .medal-preview > img { aspect-ratio: 1.45; }
   .character-sheet > img { height: clamp(15rem, 85vw, 24rem); }
 }
 
